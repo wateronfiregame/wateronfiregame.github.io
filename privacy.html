@@ -11,11 +11,12 @@
 <main>
     <a class="lang" href="fr/privacy.html" hreflang="fr">Français</a>
     <h1>Privacy Policy</h1>
-    <p class="meta">Water On Fire, by SoDazzle · Effective 24 November 2026</p>
+    <p class="meta">Water On Fire, by SoDazzle · Effective 28 November 2026</p>
 
     <p>This policy explains what the Android game <strong>Water On Fire</strong> collects, why, and what you can do
         about it. In short: the game has no account and no in-app purchases, and never asks for your name or email.
-        It sends crash reports and game statistics to Google Firebase so we can fix bugs and balance the levels. It
+        It sends crash reports and game statistics to Google Firebase, and fetches game settings from it, so we can
+        fix bugs and balance the levels. It
         can show <strong>rewarded ads</strong> from Google AdMob, but only when you choose to watch one. In the
         European Economic Area, the United Kingdom and Switzerland, the game asks for your consent before using your
         data for ads or game statistics, and you can change your answer at any time.</p>
@@ -67,12 +68,21 @@
         </tr>
         <tr>
             <td><strong>Game statistics</strong>: levels started, won, lost or left, progress, time played, hearts,
-                boosters, score modifiers, gems earned or spent, rewarded ads watched or closed; plus app version,
+                boosters, score modifiers, gems earned or spent, rewarded ads watched or closed, and the version of the
+                game settings in use; plus app version,
                 device model, Android version, approximate country or region, and a random app instance identifier
                 created by Firebase.</td>
             <td>See which levels are too hard or too easy, and improve the game.</td>
             <td>Firebase Analytics (Google)</td>
             <td>14 months</td>
+        </tr>
+        <tr>
+            <td><strong>Game settings</strong>: to fetch updated settings (gems, prices, difficulty, which ad offers
+                are shown), a random installation identifier created by Firebase, the app's identifier and version,
+                and the device's country and language, time zone and Android version.</td>
+            <td>Change the game's balance without an app update, and compare versions of the settings.</td>
+            <td>Firebase Remote Config (Google)</td>
+            <td>The identifier is kept until we ask Firebase to delete it, then removed within 180 days</td>
         </tr>
         <tr>
             <td><strong>Ad revenue</strong>: for each ad shown, its placement in the game and what it earned, added
@@ -110,12 +120,12 @@
     <h2>Legal basis</h2>
     <p>In the European Economic Area, the United Kingdom and Switzerland, ads and game statistics rely on your
         consent (Article 6(1)(a) GDPR), which you can withdraw at any time in <em>Privacy options</em>; withdrawing
-        does not affect what was done before. Crash reports, and game statistics outside those regions, rely on our
+        does not affect what was done before. Crash reports, game settings, and game statistics outside those regions, rely on our
         legitimate interest in keeping the game working and improving it (Article 6(1)(f) GDPR). Feedback you share
         is processed because you chose to send it.</p>
 
     <h2>Google as a processor</h2>
-    <p>For crash reports and game statistics, Firebase is provided by Google, which processes this data on our behalf
+    <p>For crash reports, game settings and game statistics, Firebase is provided by Google, which processes this data on our behalf
         under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing
             terms</a>. Google may process data outside the European Union, including in the United States, with the
         safeguards those terms provide. See also <a href="https://firebase.google.com/support/privacy">Privacy and
@@ -124,7 +134,7 @@
     <h2>Your rights</h2>
     <p>You can ask us to access, correct or delete your data, or object to its use, by writing to the contact
         above. For feedback you sent us, include your tester code (shown in the play log) so we can find it. Crash
-        reports, game statistics and ad data carry only random identifiers that we cannot link to you, so we cannot
+        reports, game settings requests, game statistics and ad data carry only random identifiers that we cannot link to you, so we cannot
         find them from your name or email; our copies are deleted automatically at the end of the periods above. You
         can change your consent at any time in <em>Privacy options</em>, reset your advertising ID in Android's
         settings, and stop all collection by uninstalling the game. You can also complain to the French data
